@@ -3,7 +3,7 @@
 // 2) Dopo l'iscrizione ad Amazon Affiliazione IT, inserisci il tuo tag (es. "pairpricetech-21").
 const SITE_CONFIG = {
   telegramUrl: "https://t.me/PairPriceTech",
-  amazonTag: ""
+  amazonTag: "pairpricetech-21"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
